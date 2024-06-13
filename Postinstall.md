@@ -8,6 +8,7 @@ You should unplug your device from your PC during this time.
 Scan this with your tablet
 
 ## Apps
+### Preinstalled
 You will see 5 new apps in the app drawer.
 
  | **App** | **Description** | 
@@ -19,7 +20,7 @@ You will see 5 new apps in the app drawer.
  | Via Browser | A privacy-focused web browser. | 
 
 These apps will help you customize your tablet.
-
+### Recommended apps
 You can download various customization apps from either Aurora Store or Droid-ify. 
 I recommend downloading these apps:
 - [Power shade](https://play.google.com/store/apps/details?id=com.treydev.pns&hl=en_US) from Aurora Store
