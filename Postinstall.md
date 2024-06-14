@@ -1,4 +1,4 @@
-# Deamazonifier Customization Guide
+# Customization
 
 After the script is complete, your device will restart. 
 You should unplug your device from your PC during this time.
